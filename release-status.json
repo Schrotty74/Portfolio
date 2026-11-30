@@ -252,22 +252,22 @@
   },
   "ThermalAtlas": {
     "stage": "Final",
-    "release": "v1.2.0",
-    "updatedAt": "2026-10-11T04:06:36Z",
+    "release": "v1.3.0",
+    "updatedAt": "2026-11-30T07:26:00Z",
     "assets": {
-      "dmg": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.2.0/ThermalAtlas-1.2.0-macos.dmg",
+      "dmg": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg",
       "ipk": null,
-      "zip": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.2.0/ThermalAtlas-1.2.0-macos.zip",
-      "sha256": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.2.0/ThermalAtlas-1.2.0-macos.dmg.sha256"
+      "zip": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip",
+      "sha256": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg.sha256"
     },
     "final": {
-      "release": "v1.2.0",
-      "updatedAt": "2026-10-11T04:06:36Z",
+      "release": "v1.3.0",
+      "updatedAt": "2026-11-30T07:26:00Z",
       "assets": {
-        "dmg": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.2.0/ThermalAtlas-1.2.0-macos.dmg",
+        "dmg": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg",
         "ipk": null,
-        "zip": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.2.0/ThermalAtlas-1.2.0-macos.zip",
-        "sha256": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.2.0/ThermalAtlas-1.2.0-macos.dmg.sha256"
+        "zip": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip",
+        "sha256": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg.sha256"
       }
     },
     "beta": {
