@@ -14,7 +14,7 @@ Dieser Bericht beschreibt die Prüfungen. Er ist keine Rechtsberatung und keine 
 
 ## Durchgeführte Prüfungen
 
-- `Scripts/privacy-check.sh` blockiert typische private oder geheime Dateitypen, Zugangsdaten, Token-Muster und private lokale Pfade.
+- `scripts/privacy-check.sh` blockiert typische private oder geheime Dateitypen, Zugangsdaten, Token-Muster und private lokale Pfade.
 - Die Prüfung blockiert außerdem frühere ChatGPT-Sites-Hosting-Verweise in websichtbaren Quelldateien, damit die veröffentlichte Website keine Ressourcen von dieser Hosting-Domain nachlädt.
 - Lokale Styles, Skripte und Icons stammen aus diesem Repository. Öffentliche Projektbilder verwenden `raw.githubusercontent.com/Schrotty74/...`; keine Ressource verweist auf die frühere ChatGPT-Sites-URL.
 

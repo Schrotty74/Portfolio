@@ -13,7 +13,7 @@ on:
       - "de/apps/**"
       - "assets/**"
       - "release-status.json"
-      - "Scripts/check-app-pages.mjs"
+      - "scripts/check-app-pages.mjs"
       - ".github/workflows/check-app-pages.yml"
   workflow_dispatch:
 
@@ -29,7 +29,7 @@ jobs:
         with:
           node-version: "22"
       - name: Verify app page structure and release data
-        run: node Scripts/check-app-pages.mjs
+        run: node scripts/check-app-pages.mjs
       - name: Validate common JavaScript syntax
         run: |
           node --check assets/static-app.js
@@ -37,4 +37,4 @@ jobs:
           node --check assets/app-detail.js
           node --check assets/site-chrome.js
       - name: Validate static website privacy
-        run: bash Scripts/privacy-check.sh
+        run: bash scripts/privacy-check.sh

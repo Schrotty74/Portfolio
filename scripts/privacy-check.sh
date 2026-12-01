@@ -16,7 +16,7 @@ done
 
 content_files=()
 for file in "${files[@]}"; do
-  [[ "$file" == "Scripts/privacy-check.sh" ]] && continue
+  [[ "$file" == "scripts/privacy-check.sh" ]] && continue
   [[ -f "$file" ]] && content_files+=("$file")
 done
 

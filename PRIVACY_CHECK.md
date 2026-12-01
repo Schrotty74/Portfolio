@@ -14,7 +14,7 @@ This report explains the checks. It is not a legal assessment or a guarantee tha
 
 ## Checks performed
 
-- `Scripts/privacy-check.sh` rejects common private or secret file types, credentials, token patterns and private local paths.
+- `scripts/privacy-check.sh` rejects common private or secret file types, credentials, token patterns and private local paths.
 - The check also rejects former ChatGPT Sites hosting references in website-facing source files, so the published website does not request assets from that hosting domain.
 - All local styles, scripts and icons are published from this repository. Public project images use `raw.githubusercontent.com/Schrotty74/...`; no assets point to the former ChatGPT Sites URL.
 

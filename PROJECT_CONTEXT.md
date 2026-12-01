@@ -17,13 +17,19 @@ Die Website wird als statischer Export direkt aus dem Stamm des `main`-Branches 
 | Manuelle Asset-Prüfung | `.github/workflows/check-unused-assets.yml` | Prüft bei manuellem Start auf nicht referenzierte Assets. Standard ist nur ein Bericht; Löschen erfordert die ausdrücklich gewählte Aktion `remove`. |
 | Suchmaschinen | `robots.txt`, `sitemap.xml` | Indexierungs- und Sitemap-Hinweise. |
 | Release-Status | `release-status.json`, `.github/workflows/refresh-release-status.yml` | Öffentliche GitHub-Releases der im Workflow eingetragenen Repositories; Übersicht und Detailseiten laden Status sowie aktuelle DMG-/ZIP-Zieladressen für die jeweils neueste Final- und Beta-Version innerhalb derselben GitHub-Pages-Website. |
-| Prüfung | `Scripts/privacy-check.sh`, `.github/workflows/privacy-check.yml` | Prüfung auf Geheimnisse, private Pfade und frühere Hosting-Verweise. |
+| Prüfung | `scripts/privacy-check.sh`, `.github/workflows/privacy-check.yml` | Prüfung auf Geheimnisse, private Pfade und frühere Hosting-Verweise. |
 
 Die Portfolio-Startseite bleibt die kompakte Übersicht über alle Projekte. Die normalen Projektseiten unter `apps/<slug>/` beziehungsweise `de/apps/<slug>/` sind als besucherorientierte App-Homepages gedacht: Sie erklären Zweck und Nutzen der App, zeigen – sofern vorhanden – geprüfte öffentliche Screenshots, beschreiben den grundlegenden Ablauf, stellen zentrale Funktionen und Datenschutzmerkmale dar und führen zu Repository, Downloads und technischen Details. Die separaten `technical/`-Seiten bleiben die kompakte technische Darstellung für Architektur und Technologien.
 
 Die App-Detailseiten verwenden inzwischen ein gemeinsames visuelles System. App-spezifische Abweichungen sind dort erlaubt, wo sie durch das Material sinnvoll sind, etwa unterschiedliche Galerie-Größen, Hochformatbegrenzungen oder die Web/Swift-Paarung bei UroBilanz. Inhalte, Screenshots, Funktionen und Downloads müssen weiterhin aus dem jeweiligen öffentlichen Projektstand abgeleitet werden und dürfen nicht schematisch erfunden werden.
 
 Alle Seiten sind statisch. Projektbilder werden bewusst direkt von `raw.githubusercontent.com/Schrotty74/...` geladen; damit ruft der Browser GitHub für diese Bilder auf. Andere Projekt- oder Downloadlinks werden erst nach Auswahl durch Besucher geöffnet.
+
+## Änderungen vom 1. Dezember 2026
+
+- Die Prüfscripts liegen einheitlich unter `scripts/`; Workflow- und Dokumentationspfade wurden entsprechend angepasst.
+- Der alte Ordner `preview/` mit seinen Vorschau-Seiten wurde auf ausdrücklichen Wunsch entfernt. Die regulären Seiten unter `apps/` und `de/apps/` sind davon nicht betroffen. Bisherige direkte Preview-Links führen nach der Veröffentlichung ins Leere.
+- Ausgangsstand: Commit `bef916fd1b6277665f0751bcb21921602d33916a`. Für eine gezielte Rücknahme die beiden Prüfscripts wieder nach `Scripts/` verschieben und ihre Referenzen einschließlich Selbstreferenz zurücksetzen. Der gesamte alte `preview/`-Ordner lässt sich aus dem genannten Ausgangsstand wiederherstellen. Dabei zwischenzeitliche Änderungen erhalten und die Prüfungen erneut ausführen.
 
 ## Bedienbarkeit und Barrierefreiheit
 
@@ -130,7 +136,7 @@ Diese Prüfroutine ergänzt die bestehenden Idempotenz-, Datenschutz- und Veröf
 
 ## Seiten- und Zuordnungsprüfung (30. Oktober 2026)
 
-- `Scripts/check-app-pages.mjs` liest Projektkarten aus beiden Startseiten, statt eine feste Anzahl von Apps vorzugeben. Aktuell prüft es 15 Karten und 30 zugehörige EN-/DE-Seiten; neue Karten im bestehenden HTML-Format werden automatisch einbezogen.
+- `scripts/check-app-pages.mjs` liest Projektkarten aus beiden Startseiten, statt eine feste Anzahl von Apps vorzugeben. Aktuell prüft es 15 Karten und 30 zugehörige EN-/DE-Seiten; neue Karten im bestehenden HTML-Format werden automatisch einbezogen.
 - Die Prüfung kontrolliert unter anderem Sprachvarianten, grundlegende Seitenstruktur, gemeinsame Styles, Themes, `static-app.js`, den Animationsschalter und Repository-/Release-Zuordnungen. Als Collection gekennzeichnete Karten werden bei den App-spezifischen Release-Zuordnungen gesondert behandelt. Neue Projekte müssen weiterhin vollständig eingerichtet werden; die Prüfung ergänzt keine Einträge selbst.
 - `.github/workflows/check-app-pages.yml` führt die Prüfung bei relevanten Pushes auf `main` und manuell aus. Der Workflow prüft nur und verändert keine Dateien. GitHub-Actions-Lauf `41036614676` war erfolgreich; auch der Privacy-Check und die Pages-Veröffentlichung waren erfolgreich.
 - Lokal wurde zusätzlich eine fiktive neue Karte ohne Zuordnung eingefügt: Die Prüfung meldete die fehlende Zuordnung. Dies ist eine Strukturprüfung, kein visueller Browser-, Download- oder vollständiger Release-Funktionstest.
@@ -141,7 +147,7 @@ Diese Prüfroutine ergänzt die bestehenden Idempotenz-, Datenschutz- und Veröf
 2. Öffentliche Quellen für Projektfakten prüfen; keine Angaben erfinden.
 3. Bei relevanten HTML-, CSS- oder JavaScript-Änderungen die zentrale Cache-Version bei Bedarf gezielt erhöhen und die Referenzen konsistent halten; der Validierungsworkflow darf keinen zweiten Commit oder Pages-Build erzeugen.
 4. Bei erneuten Cache-, Lade- oder Theme-Problemen `CACHE_BUSTING_PLAN.md` als Diagnose- und Prüfnotiz verwenden; keine zusätzliche automatische Umschreibung aller Seiten einführen.
-5. `bash Scripts/privacy-check.sh` und `git diff --check` ausführen.
+5. `bash scripts/privacy-check.sh` und `git diff --check` ausführen.
 6. Texte, Bilder, Ziel-URLs sowie Desktop- und Mobilansicht manuell prüfen.
 7. GitHub Pages auf `main` und `/(root)` in den Repository-Einstellungen kontrollieren, wenn die Auslieferung geändert wurde.
 8. Bei einem neuen öffentlichen Projekt die Repository-Zuordnung im Status-Workflow ergänzen und prüfen, dass das Badge auf der Übersicht erscheint.

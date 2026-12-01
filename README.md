@@ -22,7 +22,7 @@ The site provides Dark, Light and Colour themes. Their theme-specific rules are 
 - Release badges and separate latest Final/Beta download targets are refreshed daily from public GitHub release data by the repository workflow.
 - The global cache version is stored in `cache-version.txt`. `.github/workflows/global-cache-bust.yml` now validates that HTML references, CSS/JavaScript assets, internal ES-module imports and app-detail links use the same version. It does not rewrite files, create follow-up commits or trigger a second Pages deployment. Assets keep stable filenames; no versioned physical copies are created. For cache-, loading- or deployment-related problems, follow [CACHE_BUSTING_PLAN.md](CACHE_BUSTING_PLAN.md).
 - The manual **Check unused static assets** workflow reports unused resources by default; removal requires choosing `remove` when starting it.
-- Before publication, run `bash Scripts/privacy-check.sh`, review public texts and images manually, and run `git diff --check`.
+- Before publication, run `bash scripts/privacy-check.sh`, review public texts and images manually, and run `git diff --check`.
 - The documented privacy review is in [PRIVACY_CHECK.md](PRIVACY_CHECK.md).
 - Rules for adding or updating a project are in [PORTFOLIO_UPDATE.md](PORTFOLIO_UPDATE.md).
 
