@@ -220,14 +220,14 @@
     }
   },
   "HealthAtlas": {
-    "stage": "Final",
-    "release": "v2.0.0",
-    "updatedAt": "2026-09-21T03:55:40Z",
+    "stage": "Beta",
+    "release": "v2.1.0-beta",
+    "updatedAt": "2026-12-03T06:16:14Z",
     "assets": {
-      "dmg": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.0.0/HealthAtlas-2.0.0-macos.dmg",
+      "dmg": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg",
       "ipk": null,
-      "zip": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.0.0/HealthAtlas-2.0.0-macos.zip",
-      "sha256": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.0.0/HealthAtlas-2.0.0-macos.dmg.sha256"
+      "zip": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip",
+      "sha256": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg.sha256"
     },
     "final": {
       "release": "v2.0.0",
@@ -240,13 +240,13 @@
       }
     },
     "beta": {
-      "release": "v1.6.0-beta",
-      "updatedAt": "2026-09-20T05:23:31Z",
+      "release": "v2.1.0-beta",
+      "updatedAt": "2026-12-03T06:16:14Z",
       "assets": {
-        "dmg": "https://github.com/Schrotty74/HealthAtlas/releases/download/v1.6.0-beta/HealthAtlas-Beta-1.6.0-macos.dmg",
+        "dmg": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg",
         "ipk": null,
-        "zip": "https://github.com/Schrotty74/HealthAtlas/releases/download/v1.6.0-beta/HealthAtlas-Beta-1.6.0-macos.zip",
-        "sha256": "https://github.com/Schrotty74/HealthAtlas/releases/download/v1.6.0-beta/HealthAtlas-Beta-1.6.0-macos.dmg.sha256"
+        "zip": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip",
+        "sha256": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg.sha256"
       }
     }
   },
