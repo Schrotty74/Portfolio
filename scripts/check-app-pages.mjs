@@ -47,6 +47,14 @@ for (const [lang, html] of Object.entries(homes)) {
     check(page.includes('data-motion-toggle'), `Missing motion control: ${file}`);
     const other = `${lang === 'de' ? '' : 'de/'}apps/${slug}`;
     check(page.includes(`/Portfolio/${other}`), `Missing language counterpart link: ${file}`);
+    const releaseSource = status[repo];
+    const hasDownloads = [releaseSource?.final, releaseSource?.beta].some(release =>
+      Object.values(release?.assets || {}).some(Boolean));
+    if (!collections.has(slug) && hasDownloads) {
+      const releases = `https://github.com/Schrotty74/${repo}/releases`;
+      check(page.includes(`href="${releases}"`), `Missing all-releases fallback: ${file}`);
+      check(!page.includes(`href="${releases}/download/`), `Versioned static download bypasses fallback: ${file}`);
+    }
   }
 }
 check([...cards.en].sort().join('|') === [...cards.de].sort().join('|'), 'English and German project cards differ');
