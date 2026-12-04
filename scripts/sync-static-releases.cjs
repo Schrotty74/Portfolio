@@ -12,12 +12,47 @@ function group(kind,entry,de){
   const note=kind==="beta"?'<p class="release-note">'+(de?"Beta-Versionen können noch Fehler oder unvollständige Funktionen enthalten. Nutzung auf eigenes Risiko.":"Beta versions may still contain errors or incomplete features. Use them at your own risk.")+"</p>":"";
   return '<div class="release-group"><p><strong>'+title+'</strong> · '+escape(entry.release)+'</p><div class="resource-links">'+links+'</div>'+note+'</div>';
 }
+// HealthAtlas has custom release markup consumed by initAppHomepage; preserve its IDs.
+function syncHealthAtlas(html,data,de){
+  function updateTag(tag,id,update){
+    const re=new RegExp('<'+tag+'\\b[^>]*\\bid="'+id+'"[^>]*>');
+    if(!re.test(html))throw Error("Missing HealthAtlas release element: "+id);
+    html=html.replace(re,update);
+  }
+  function show(tag,visible){
+    return tag.replace(/ hidden(?=[ >])/g,"").replace(/>$/,visible?">":" hidden>");
+  }
+  function link(id,url){
+    updateTag("a",id,(tag)=>show(tag.replace(/href="[^"]*"/,()=> 'href="'+escape(url||"#")+'"'),!!url));
+  }
+  function label(id,text,suffix=""){
+    const re=new RegExp('(<(?:span|a)\\b[^>]*\\bid="'+id+'"[^>]*>)[^<]*'+suffix);
+    if(!re.test(html))throw Error("Missing HealthAtlas release label: "+id);
+    html=html.replace(re,(_,open)=>open+escape(text)+suffix);
+  }
+  for(const kind of ["final","beta"]){
+    const release=data[kind],assets=release?.assets||{};
+    updateTag("div",kind+"-release-group",tag=>show(tag,!!(release?.release&&(assets.dmg||assets.zip||assets.sha256))));
+    label(kind+"-release-version",release?.release||"");
+    for(const type of ["dmg","zip","sha256"])link(kind+"-download-"+type,assets[type]);
+  }
+  const stage=data.stage==="Development"&&de?"Entwicklung":data.stage;
+  label("health-version",stage+(data.release?" · "+data.release:""));
+  link("hero-download",data.assets?.dmg||data.assets?.zip);
+  label("hero-download",data.stage==="Beta"?(de?"Beta herunterladen":"Download beta"):(de?"Final herunterladen":"Download final")," ");
+  return html;
+}
 let count=0;
 for(const [repo,slug] of Object.entries(slugs)){
   const data=status[repo];if(!data)continue;
   for(const locale of ["","de/"]){
     const file=locale+"apps/"+slug+"/index.html";if(!fs.existsSync(file))continue;
     let html=fs.readFileSync(file,"utf8"),next=html,de=!!locale;
+    if(repo==="HealthAtlas"){
+      next=syncHealthAtlas(html,data,de);
+      if(next!==html){fs.writeFileSync(file,next);count++;}
+      continue;
+    }
     // Preserve all layout markup; only update the existing pill and release groups.
     next=next.replace(/(<div class="status-pill">)[\s\S]*?(<\/div>)/,(m,a,b)=>a+escape(data.stage+(data.release?" "+data.release:""))+b);
     const begin=next.indexOf('<div class="release-group">');
