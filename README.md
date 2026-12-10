@@ -27,3 +27,7 @@ The site provides Dark, Light and Colour themes. Their theme-specific rules are 
 - Rules for adding or updating a project are in [PORTFOLIO_UPDATE.md](PORTFOLIO_UPDATE.md).
 
 <!-- pages-deploy-test-2026-09-22 -->
+
+## Repo activity
+
+![Alt](https://repobeats.axiom.co/api/embed/652fe29f4671fc6d0b91058f35781f2e7b153bdf.svg "Repobeats analytics image")

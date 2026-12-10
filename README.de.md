@@ -24,3 +24,7 @@ Die Website bietet Dunkel, Hell und Bunt. Theme-spezifische Regeln liegen getren
 - Vor einer Veröffentlichung `bash scripts/privacy-check.sh` und `git diff --check` ausführen sowie Texte und Bilder manuell prüfen.
 - Die dokumentierte Datenschutzprüfung steht in [PRIVACY_CHECK.de.md](PRIVACY_CHECK.de.md).
 - Regeln für neue oder geänderte Projekte stehen in [PORTFOLIO_UPDATE.md](PORTFOLIO_UPDATE.md).
+
+## Repo activity
+
+![Alt](https://repobeats.axiom.co/api/embed/652fe29f4671fc6d0b91058f35781f2e7b153bdf.svg "Repobeats analytics image")
