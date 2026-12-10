@@ -9,7 +9,7 @@ const configs=[
  {repo:"LG-G5-Apps",slug:"lg-g5-apps",root:"apps",kind:"apps"}
 ];
 function safe(x){return String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-const nice=s=>s==="MischiefDuo"?"Whiskers & Squeak":s==="FinderGuy"?"Finder Guy":s==="BoxSystemInfo"?"Box Systeminfo":s==="system-monitor"?"G5 System Monitor":s.replace(/[-_]/g," ");
+const nice=s=>s==="Biber"?"Biber mit Walnuss":s==="MischiefDuo"?"Whiskers & Squeak":s==="FinderGuy"?"Finder Guy":s==="BoxSystemInfo"?"Box Systeminfo":s==="system-monitor"?"G5 System Monitor":s.replace(/[-_]/g," ");
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9-]/g,"-");
 async function get(url){const r=await fetch(url,{headers:{Accept:"application/vnd.github+json",...(process.env.GH_TOKEN?{Authorization:"Bearer "+process.env.GH_TOKEN}:{})}});if(r.status===404)return null;if(!r.ok)throw new Error(url+": "+r.status);return r.json();}
 async function read(repo,filename){const r=await get(base+repo+"/contents/"+filename);return r?.content?Buffer.from(r.content,"base64").toString("utf8"):"";}

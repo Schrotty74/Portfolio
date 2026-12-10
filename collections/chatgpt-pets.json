@@ -2,6 +2,16 @@
   "repository": "chatgpt-pets",
   "items": [
     {
+      "name": "Biber mit Walnuss",
+      "slug": "biber",
+      "folder": "Biber",
+      "url": "https://github.com/Schrotty74/chatgpt-pets/tree/main/Biber",
+      "version": null,
+      "releaseUrl": null,
+      "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Biber/biber-spritesheet.webp",
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Biber/preview-transparent.png"
+    },
+    {
       "name": "Byte",
       "slug": "byte",
       "folder": "Byte",
