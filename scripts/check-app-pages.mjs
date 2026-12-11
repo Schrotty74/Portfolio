@@ -1,10 +1,19 @@
 #!/usr/bin/env node
 // Read-only checks for the current static portfolio and release mappings.
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
 const read = p => readFileSync(p, 'utf8');
 const failures = [];
 const check = (condition, message) => { if (!condition) failures.push(message); };
+const checkAiNotice = (page, lang, file) => {
+  const sections = [...page.matchAll(/<section\b([^>]*\bclass="[^"]*\bai-detail\b[^"]*"[^>]*)>([\s\S]*?)<\/section>/g)];
+  const heading = lang === 'de' ? 'KI-gestützte Entwicklung' : 'AI-assisted development';
+  const [section] = sections;
+  const paragraphs = section && [...section[2].matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)];
+  const hasText = paragraphs?.some(([, text]) => text.replace(/<[^>]+>/g, '').trim() !== heading && text.replace(/<[^>]+>/g, '').trim().length > 0);
+  check(sections.length === 1 && !/\b(?:hidden(?=\s|=|$)|aria-hidden="true")/.test(section?.[1] || '')
+    && section?.[2].includes('>' + heading + '<') && hasText, `Missing visible AI-assistance notice: ${file}`);
+};
 const object = (source, pattern, label) => {
   const match = source.match(pattern);
   if (!match) { failures.push(`Missing mapping: ${label}`); return {}; }
@@ -59,6 +68,15 @@ for (const [lang, html] of Object.entries(homes)) {
     const file = `${lang === 'de' ? 'de/' : ''}apps/${slug}/index.html`;
     if (!existsSync(file)) { failures.push(`Missing ${lang} page: ${slug}`); continue; }
     const page = read(file);
+    checkAiNotice(page, lang, file);
+    const itemDirectory = file.replace(/index\.html$/, 'items');
+    if (existsSync(itemDirectory)) {
+      for (const item of readdirSync(itemDirectory, { withFileTypes: true }).filter(entry => entry.isDirectory())) {
+        const itemPage = `${itemDirectory}/${item.name}/index.html`;
+        check(existsSync(itemPage), `Missing collection item page: ${itemPage}`);
+        if (existsSync(itemPage)) checkAiNotice(read(itemPage), lang, itemPage);
+      }
+    }
     check(page.includes(`lang="${lang}"`), `Missing language: ${file}`);
     for (const asset of ['styles.css', 'dark-theme.css', 'light-theme.css', 'color-theme.css', 'static-app.js']) check(page.includes(`assets/${asset}`), `Missing ${asset}: ${file}`);
     check(page.includes('detail-shell'), `Missing detail shell: ${file}`);
