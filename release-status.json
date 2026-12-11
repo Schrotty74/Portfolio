@@ -368,6 +368,28 @@
       }
     }
   },
+  "TunerAtlas": {
+    "stage": "Final",
+    "release": "v1.99.26",
+    "updatedAt": "2026-11-25T07:02:25Z",
+    "assets": {
+      "dmg": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.26/TunerAtlas_1.99.26_arm64.dmg",
+      "ipk": null,
+      "zip": null,
+      "sha256": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.26/SHA256SUMS.txt"
+    },
+    "final": {
+      "release": "v1.99.26",
+      "updatedAt": "2026-11-25T07:02:25Z",
+      "assets": {
+        "dmg": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.26/TunerAtlas_1.99.26_arm64.dmg",
+        "ipk": null,
+        "zip": null,
+        "sha256": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.26/SHA256SUMS.txt"
+      }
+    },
+    "beta": null
+  },
   "Enigma-Plugins": {
     "stage": "Collection",
     "release": null,

@@ -158,3 +158,7 @@ Bei größeren Änderungen an Struktur, Datenschutz oder Veröffentlichung diese
 
 - Die Startseiten zeigen **16 Projekt- und Sammlungskarten**. NZBPort Downloader ist ein eigenes Projekt neben NZBPort, mit zweisprachiger App- und Technikseite unter `nzbport-downloader`.
 - Die App lädt direkt per NNTP über TLS. Die öffentlichen Release-Daten stammen aus `Schrotty74/NZBPort-Downloader`; das bisherige NZBPort behält seine eigenen Seiten und Release-Daten.
+
+## Ergänzung vom 11. Dezember 2026: TunerAtlas
+
+- Die Portfolio-Startseiten zeigen **17 Projekt- und Sammlungskarten**. TunerAtlas ist mit eigener App- und Technikseite auf Deutsch und Englisch unter `tuneratlas` aufgeführt. Die Release-Daten stammen aus `Schrotty74/TunerAtlas`.
