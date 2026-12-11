@@ -346,6 +346,28 @@
       }
     }
   },
+  "NZBPort-Downloader": {
+    "stage": "Beta",
+    "release": "v0.1.0-beta.3",
+    "updatedAt": "2026-12-06T11:21:14Z",
+    "assets": {
+      "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/NZBPort-Downloader-0.1.0-beta.3-arm64.dmg",
+      "ipk": null,
+      "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/NZBPort-Downloader-0.1.0-beta.3-arm64.zip",
+      "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/SHA256SUMS.txt"
+    },
+    "final": null,
+    "beta": {
+      "release": "v0.1.0-beta.3",
+      "updatedAt": "2026-12-06T11:21:14Z",
+      "assets": {
+        "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/NZBPort-Downloader-0.1.0-beta.3-arm64.dmg",
+        "ipk": null,
+        "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/NZBPort-Downloader-0.1.0-beta.3-arm64.zip",
+        "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/SHA256SUMS.txt"
+      }
+    }
+  },
   "Enigma-Plugins": {
     "stage": "Collection",
     "release": null,

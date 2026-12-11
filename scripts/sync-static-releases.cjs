@@ -1,7 +1,7 @@
 "use strict";
 const fs=require("fs"),path=require("path");
 const status=JSON.parse(fs.readFileSync("release-status.json","utf8"));
-const slugs={"e2Atlas":"e2atlas","AppAtlas":"appatlas","FileAtlas":"fileatlas","CodexVault":"codexvault","BudgetAtlas":"budgetatlas","CalcBoy":"calcboy","Skybreak-Protocol":"skybreak-protocol","UroBilanz":"urobilanz","HealthAtlas":"healthatlas","ThermalAtlas":"thermalatlas","chatgpt-pets":"chatgpt-pets","Shortcuts":"shortcuts","NZBPort":"nzbport"};
+const slugs={"e2Atlas":"e2atlas","AppAtlas":"appatlas","FileAtlas":"fileatlas","CodexVault":"codexvault","BudgetAtlas":"budgetatlas","CalcBoy":"calcboy","Skybreak-Protocol":"skybreak-protocol","UroBilanz":"urobilanz","HealthAtlas":"healthatlas","ThermalAtlas":"thermalatlas","chatgpt-pets":"chatgpt-pets","Shortcuts":"shortcuts","NZBPort":"nzbport","NZBPort-Downloader":"nzbport-downloader"};
 function escape(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 // Keep project badges current; versioned downloads are rendered only by client-side code.
 let count=0;

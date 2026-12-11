@@ -153,3 +153,8 @@ Diese Prüfroutine ergänzt die bestehenden Idempotenz-, Datenschutz- und Veröf
 8. Bei einem neuen öffentlichen Projekt die Repository-Zuordnung im Status-Workflow ergänzen und prüfen, dass das Badge auf der Übersicht erscheint.
 
 Bei größeren Änderungen an Struktur, Datenschutz oder Veröffentlichung dieses Dokument und `NEXT_STEPS.md` aktualisieren.
+
+## Ergänzung vom 11. Dezember 2026: NZBPort Downloader
+
+- Die Startseiten zeigen **16 Projekt- und Sammlungskarten**. NZBPort Downloader ist ein eigenes Projekt neben NZBPort, mit zweisprachiger App- und Technikseite unter `nzbport-downloader`.
+- Die App lädt direkt per NNTP über TLS. Die öffentlichen Release-Daten stammen aus `Schrotty74/NZBPort-Downloader`; das bisherige NZBPort behält seine eigenen Seiten und Release-Daten.
