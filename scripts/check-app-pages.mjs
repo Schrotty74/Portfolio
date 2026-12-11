@@ -25,6 +25,24 @@ const cards = {};
 for (const [lang, html] of Object.entries(homes)) {
   const prefix = lang === 'de' ? '/Portfolio/de/apps/' : '/Portfolio/apps/';
   cards[lang] = Array.from(html.matchAll(/<a href="([^" ]+)" class="app-card"/g), m => m[1]).filter(h => h.startsWith(prefix)).map(h => h.slice(prefix.length).replace(/\/index\.html$/, ''));
+  const heroCount = html.match(/class="hero-meta"><span><b>(\d+)<\/b>/);
+  check(Number(heroCount?.[1]) === cards[lang].length, 'Wrong ' + lang + ' hero project count');
+  const filterCount = html.match(/<p role="status"[^>]*>([\s\S]*?)<\/p>/)?.[1]
+    .replace(/<!--[\s\S]*?-->/g, '').match(/^(\d+)\s+(?:of|von)\s+(\d+)\s/);
+  check(Number(filterCount?.[1]) === cards[lang].length && Number(filterCount?.[2]) === cards[lang].length,
+    'Wrong ' + lang + ' initial project filter count');
+  try {
+    const structured = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1]);
+    const list = structured.mainEntity;
+    const matches = cards[lang].every((slug, index) => {
+      const item = list.itemListElement[index];
+      return item?.position === index + 1 && item.url === 'https://schrotty74.github.io' + prefix + slug + '/index.html';
+    });
+    check(list.numberOfItems === cards[lang].length && list.itemListElement.length === cards[lang].length && matches,
+      'Wrong ' + lang + ' structured project list');
+  } catch {
+    check(false, 'Invalid ' + lang + ' structured project list');
+  }
   check(new Set(cards[lang]).size === cards[lang].length, `Duplicate ${lang} cards`);
   check(cards[lang].length > 0, `No ${lang} project cards found`);
   check(Object.keys(mappings[lang]).length === cards[lang].length, `${lang} card and repository mapping counts differ`);
