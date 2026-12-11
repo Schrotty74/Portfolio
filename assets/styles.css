@@ -23,3 +23,11 @@ html[data-motion-paused="true"] :is(.detail-page>section,.health-section)::after
   .detail-grid h1,.technical-page h1,.health-hero h1 { font-size:clamp(2.5rem,12vw,4.9rem); }
 }
 
+/* Shared AI-assistance callout on app and collection pages. */
+.ai-detail {
+  border-left: 4px solid var(--coral) !important;
+  padding-left: 24px !important;
+}
+@media (width <= 640px) {
+  .ai-detail { padding-left: 18px !important; }
+}

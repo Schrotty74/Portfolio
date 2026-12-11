@@ -158,10 +158,6 @@
   font-size: 1rem;
   line-height: 1.78;
 }
-.ai-detail {
-  border-left: 4px solid var(--coral) !important;
-  padding-left: 24px !important;
-}
 .feature-list,
 .feature-list.expanded {
   display: grid !important;
@@ -274,7 +270,6 @@
   .detail-page > section::after { height: 15px; background-size: 70px 15px; }
   .feature-list,
   .feature-list.expanded { grid-template-columns: 1fr; }
-  .ai-detail { padding-left: 18px !important; }
 }
 @media (prefers-reduced-motion: reduce) {
   .app-compat-marquee-track { animation: none; transform: none; }
