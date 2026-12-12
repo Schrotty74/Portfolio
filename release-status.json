@@ -38,7 +38,8 @@
       "dmg": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg",
       "ipk": null,
       "zip": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.zip",
-      "sha256": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg.sha256"
+      "sha256": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg.sha256",
+      "sha256Zip": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.zip.sha256"
     },
     "final": {
       "release": "v1.2.3",
@@ -47,7 +48,8 @@
         "dmg": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg",
         "ipk": null,
         "zip": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.zip",
-        "sha256": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg.sha256"
+        "sha256": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg.sha256",
+        "sha256Zip": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.zip.sha256"
       }
     },
     "beta": {
@@ -57,7 +59,8 @@
         "dmg": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.2-beta.1/AppAtlas-1.2.2-beta.1-macos.dmg",
         "ipk": null,
         "zip": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.2-beta.1/AppAtlas-1.2.2-beta.1-macos.zip",
-        "sha256": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.2-beta.1/AppAtlas-1.2.2-beta.1-macos.dmg.sha256"
+        "sha256": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.2-beta.1/AppAtlas-1.2.2-beta.1-macos.dmg.sha256",
+        "sha256Zip": "https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.2-beta.1/AppAtlas-1.2.2-beta.1-macos.zip.sha256"
       }
     }
   },
@@ -196,7 +199,8 @@
       "dmg": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg",
       "ipk": null,
       "zip": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.zip",
-      "sha256": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg.sha256"
+      "sha256": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg.sha256",
+      "sha256Zip": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.zip.sha256"
     },
     "final": {
       "release": "v1.7.4",
@@ -205,7 +209,8 @@
         "dmg": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg",
         "ipk": null,
         "zip": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.zip",
-        "sha256": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg.sha256"
+        "sha256": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg.sha256",
+        "sha256Zip": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.zip.sha256"
       }
     },
     "beta": {
@@ -215,7 +220,8 @@
         "dmg": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4-beta.2/UroBilanz-macOS-Swift-v1.7.4-beta.2.dmg",
         "ipk": null,
         "zip": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4-beta.2/UroBilanz-macOS-Swift-v1.7.4-beta.2.zip",
-        "sha256": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4-beta.2/UroBilanz-macOS-Swift-v1.7.4-beta.2.dmg.sha256"
+        "sha256": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4-beta.2/UroBilanz-macOS-Swift-v1.7.4-beta.2.dmg.sha256",
+        "sha256Zip": "https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4-beta.2/UroBilanz-macOS-Swift-v1.7.4-beta.2.zip.sha256"
       }
     }
   },
@@ -290,7 +296,7 @@
   "chatgpt-pets": {
     "stage": "Development",
     "release": null,
-    "updatedAt": "2026-12-10T05:37:08Z",
+    "updatedAt": "2026-12-12T13:12:02Z",
     "assets": {
       "dmg": null,
       "zip": null,
@@ -354,23 +360,23 @@
   },
   "NZBPort-Downloader": {
     "stage": "Beta",
-    "release": "v0.1.0-beta.3",
-    "updatedAt": "2026-12-06T11:21:14Z",
+    "release": "v0.1.0-beta.4",
+    "updatedAt": "2026-12-12T05:18:36Z",
     "assets": {
-      "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/NZBPort-Downloader-0.1.0-beta.3-arm64.dmg",
+      "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.dmg",
       "ipk": null,
-      "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/NZBPort-Downloader-0.1.0-beta.3-arm64.zip",
-      "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/SHA256SUMS.txt"
+      "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.zip",
+      "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/SHA256SUMS.txt"
     },
     "final": null,
     "beta": {
-      "release": "v0.1.0-beta.3",
-      "updatedAt": "2026-12-06T11:21:14Z",
+      "release": "v0.1.0-beta.4",
+      "updatedAt": "2026-12-12T05:18:36Z",
       "assets": {
-        "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/NZBPort-Downloader-0.1.0-beta.3-arm64.dmg",
+        "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.dmg",
         "ipk": null,
-        "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/NZBPort-Downloader-0.1.0-beta.3-arm64.zip",
-        "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/SHA256SUMS.txt"
+        "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.zip",
+        "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/SHA256SUMS.txt"
       }
     }
   },
