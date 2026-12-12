@@ -62,6 +62,17 @@
       "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Nyx/preview-transparent.png"
     },
     {
+      "name": "Spindle",
+      "slug": "spindle",
+      "folder": "Spindle",
+      "url": "https://github.com/Schrotty74/chatgpt-pets/tree/main/Spindle",
+      "version": null,
+      "releaseUrl": null,
+      "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Spindle/spindle-spritesheet.webp",
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Spindle/preview-hd.webp",
+      "video": "/Portfolio/assets/pets/spindle-preview.mp4"
+    },
+    {
       "name": "Whiskers & Squeak",
       "slug": "mischiefduo",
       "folder": "MischiefDuo",
