@@ -60,14 +60,26 @@ jobs:
               const assetFor = (test) => release.assets.find(asset =>
                 (!appPrefix || asset.name.toLowerCase().startsWith(appPrefix)) && test(asset.name.toLowerCase())
               )?.browser_download_url || null;
+              const dmg = assetFor(name => name.endsWith(".dmg"));
+              const zip = assetFor(name => name.endsWith(".zip"));
+              const checksumFor = url => {
+                if (!url) return null;
+                const file = decodeURIComponent(new URL(url).pathname.split("/").pop()).toLowerCase();
+                return assetFor(name => name === file + ".sha256");
+              };
+              // Keep the existing generic checksum for projects with a single checksum or manifest.
+              const dmgChecksum = checksumFor(dmg);
+              const zipChecksum = checksumFor(zip);
+              const hasSeparateChecksums = Boolean(dmgChecksum && zipChecksum);
               return {
                 release: release.tag_name,
                 updatedAt: release.published_at || release.created_at,
                 assets: {
-                  dmg: assetFor(name => name.endsWith(".dmg")),
+                  dmg,
                   ipk: assetFor(name => name.endsWith(".ipk")),
-                  zip: assetFor(name => name.endsWith(".zip")),
-                  sha256: assetFor(name => /(?:sha256|checksum)/i.test(name))
+                  zip,
+                  sha256: hasSeparateChecksums ? dmgChecksum : assetFor(name => /(?:sha256|checksum)/i.test(name)),
+                  ...(hasSeparateChecksums ? { sha256Zip: zipChecksum } : {})
                 }
               };
             };

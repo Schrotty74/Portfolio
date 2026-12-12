@@ -227,7 +227,8 @@
       "dmg": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg",
       "ipk": null,
       "zip": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip",
-      "sha256": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg.sha256"
+      "sha256": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg.sha256",
+      "sha256Zip": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip.sha256"
     },
     "final": {
       "release": "v2.0.0",
@@ -236,7 +237,8 @@
         "dmg": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.0.0/HealthAtlas-2.0.0-macos.dmg",
         "ipk": null,
         "zip": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.0.0/HealthAtlas-2.0.0-macos.zip",
-        "sha256": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.0.0/HealthAtlas-2.0.0-macos.dmg.sha256"
+        "sha256": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.0.0/HealthAtlas-2.0.0-macos.dmg.sha256",
+        "sha256Zip": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.0.0/HealthAtlas-2.0.0-macos.zip.sha256"
       }
     },
     "beta": {
@@ -246,7 +248,8 @@
         "dmg": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg",
         "ipk": null,
         "zip": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip",
-        "sha256": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg.sha256"
+        "sha256": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg.sha256",
+        "sha256Zip": "https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip.sha256"
       }
     }
   },
@@ -258,7 +261,8 @@
       "dmg": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg",
       "ipk": null,
       "zip": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip",
-      "sha256": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg.sha256"
+      "sha256": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg.sha256",
+      "sha256Zip": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip.sha256"
     },
     "final": {
       "release": "v1.3.0",
@@ -267,7 +271,8 @@
         "dmg": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg",
         "ipk": null,
         "zip": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip",
-        "sha256": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg.sha256"
+        "sha256": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg.sha256",
+        "sha256Zip": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip.sha256"
       }
     },
     "beta": {
@@ -277,7 +282,8 @@
         "dmg": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.2.0-beta.7/ThermalAtlas-Beta-1.2.0-beta.7-macos.dmg",
         "ipk": null,
         "zip": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.2.0-beta.7/ThermalAtlas-Beta-1.2.0-beta.7-macos.zip",
-        "sha256": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.2.0-beta.7/ThermalAtlas-Beta-1.2.0-beta.7-macos.dmg.sha256"
+        "sha256": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.2.0-beta.7/ThermalAtlas-Beta-1.2.0-beta.7-macos.dmg.sha256",
+        "sha256Zip": "https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.2.0-beta.7/ThermalAtlas-Beta-1.2.0-beta.7-macos.zip.sha256"
       }
     }
   },
