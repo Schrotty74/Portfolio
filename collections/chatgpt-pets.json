@@ -9,7 +9,8 @@
       "version": null,
       "releaseUrl": null,
       "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Biber/biber-spritesheet.webp",
-      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Biber/preview-hd.webp"
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Biber/preview-hd.webp",
+      "video": "/Portfolio/assets/pets/biber-preview.mp4"
     },
     {
       "name": "Byte",
@@ -19,7 +20,8 @@
       "version": null,
       "releaseUrl": null,
       "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Byte/spritesheet-builder-v2.webp",
-      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Byte/preview-transparent.png"
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Byte/preview-transparent.png",
+      "video": "/Portfolio/assets/pets/byte-preview.mp4"
     },
     {
       "name": "Delta",
@@ -29,7 +31,8 @@
       "version": null,
       "releaseUrl": null,
       "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Delta/spritesheet-warp-v2.webp",
-      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Delta/preview-transparent.png"
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Delta/preview-transparent.png",
+      "video": "/Portfolio/assets/pets/delta-preview.mp4"
     },
     {
       "name": "Finder Guy",
@@ -39,7 +42,8 @@
       "version": null,
       "releaseUrl": null,
       "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/FinderGuy/finder-guy-spritesheet-v2.webp",
-      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/FinderGuy/preview-transparent.png"
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/FinderGuy/preview-transparent.png",
+      "video": "/Portfolio/assets/pets/finderguy-preview.mp4"
     },
     {
       "name": "Inky",
@@ -49,7 +53,8 @@
       "version": null,
       "releaseUrl": null,
       "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Inky/inky-spritesheet.webp",
-      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Inky/preview-transparent.png"
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Inky/preview-transparent.png",
+      "video": "/Portfolio/assets/pets/inky-preview.mp4"
     },
     {
       "name": "Nyx",
@@ -59,7 +64,8 @@
       "version": null,
       "releaseUrl": null,
       "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Nyx/nyx-spritesheet.webp",
-      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Nyx/preview-transparent.png"
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Nyx/preview-transparent.png",
+      "video": "/Portfolio/assets/pets/nyx-preview.mp4"
     },
     {
       "name": "Spindle",
@@ -80,7 +86,8 @@
       "version": null,
       "releaseUrl": null,
       "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/MischiefDuo/whiskers-squeak-spritesheet.webp",
-      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/MischiefDuo/preview-transparent.png"
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/MischiefDuo/preview-transparent.png",
+      "video": "/Portfolio/assets/pets/mischiefduo-preview.mp4"
     },
     {
       "name": "WonderCube",
@@ -90,7 +97,8 @@
       "version": null,
       "releaseUrl": null,
       "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/WonderCube/spritesheet.webp",
-      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/WonderCube/preview-transparent.png"
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/WonderCube/preview-transparent.png",
+      "video": "/Portfolio/assets/pets/wondercube-preview.mp4"
     },
     {
       "name": "Woodi",
@@ -100,7 +108,8 @@
       "version": null,
       "releaseUrl": null,
       "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Woodi/spritesheet.webp",
-      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Woodi/preview-transparent.png"
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Woodi/preview-transparent.png",
+      "video": "/Portfolio/assets/pets/woodi-preview.mp4"
     }
   ]
 }
