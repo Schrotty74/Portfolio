@@ -328,23 +328,23 @@
     "beta": null
   },
   "NZBPort": {
-    "stage": "Beta",
-    "release": "v0.2.9",
-    "updatedAt": "2026-11-26T08:19:50Z",
+    "stage": "Final",
+    "release": "v1.0",
+    "updatedAt": "2026-12-13T07:06:55Z",
     "assets": {
-      "dmg": "https://github.com/Schrotty74/NZBPort/releases/download/v0.2.9/NZBPort-0.2.9-arm64.dmg",
+      "dmg": "https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.dmg",
       "ipk": null,
-      "zip": "https://github.com/Schrotty74/NZBPort/releases/download/v0.2.9/NZBPort-0.2.9-arm64.zip",
-      "sha256": "https://github.com/Schrotty74/NZBPort/releases/download/v0.2.9/SHA256SUMS-0.2.9.txt"
+      "zip": "https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.zip",
+      "sha256": "https://github.com/Schrotty74/NZBPort/releases/download/v1.0/SHA256SUMS-1.0.txt"
     },
     "final": {
-      "release": "v0.1.0",
-      "updatedAt": "2026-10-21T08:56:17Z",
+      "release": "v1.0",
+      "updatedAt": "2026-12-13T07:06:55Z",
       "assets": {
-        "dmg": "https://github.com/Schrotty74/NZBPort/releases/download/v0.1.0/NZBPort-0.1.0-arm64.dmg",
+        "dmg": "https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.dmg",
         "ipk": null,
-        "zip": "https://github.com/Schrotty74/NZBPort/releases/download/v0.1.0/NZBPort-0.1.0-arm64.zip",
-        "sha256": "https://github.com/Schrotty74/NZBPort/releases/download/v0.1.0/SHA256SUMS.txt"
+        "zip": "https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.zip",
+        "sha256": "https://github.com/Schrotty74/NZBPort/releases/download/v1.0/SHA256SUMS-1.0.txt"
       }
     },
     "beta": {
