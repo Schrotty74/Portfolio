@@ -65,12 +65,19 @@ jobs:
               const checksumFor = url => {
                 if (!url) return null;
                 const file = decodeURIComponent(new URL(url).pathname.split("/").pop()).toLowerCase();
-                return assetFor(name => name === file + ".sha256");
+                return assetFor(name => name === file + ".sha256" || name === file + ".sha256.txt");
               };
-              // Keep the existing generic checksum for projects with a single checksum or manifest.
+              const digestFor = url => {
+                const digest = release.assets.find(asset => asset.browser_download_url === url)?.digest;
+                return /^sha256:[a-f0-9]{64}$/i.test(digest || "") ? digest.slice(7).toLowerCase() : null;
+              };
               const dmgChecksum = checksumFor(dmg);
               const zipChecksum = checksumFor(zip);
-              const hasSeparateChecksums = Boolean(dmgChecksum && zipChecksum);
+              const manifest = dmgChecksum && zipChecksum ? null
+                : assetFor(name => /^(?:sha[-_]?256sums|checksums)(?:[-_.].*)?$/.test(name));
+              const digests = {};
+              if (dmg && !manifest && !dmgChecksum && digestFor(dmg)) digests.dmg = digestFor(dmg);
+              if (zip && !manifest && !zipChecksum && digestFor(zip)) digests.zip = digestFor(zip);
               return {
                 release: release.tag_name,
                 updatedAt: release.published_at || release.created_at,
@@ -78,8 +85,9 @@ jobs:
                   dmg,
                   ipk: assetFor(name => name.endsWith(".ipk")),
                   zip,
-                  sha256: hasSeparateChecksums ? dmgChecksum : assetFor(name => /(?:sha256|checksum)/i.test(name)),
-                  ...(hasSeparateChecksums ? { sha256Zip: zipChecksum } : {})
+                  sha256: manifest || dmgChecksum,
+                  ...(!manifest && zipChecksum ? { sha256Zip: zipChecksum } : {}),
+                  ...(Object.keys(digests).length ? { digests } : {})
                 }
               };
             };
@@ -147,6 +155,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/sync-collections.cjs
       - name: Sync GitHub profile release statuses
+        if: github.event_name != 'push'
         env:
           PROFILE_SYNC_TOKEN: ${{ secrets.PROFILE_SYNC_TOKEN }}
         run: |
