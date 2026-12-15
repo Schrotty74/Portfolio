@@ -103,7 +103,11 @@
       "dmg": "https://github.com/Schrotty74/CodexVault/releases/download/v1.0.0/CodexVault-1.0.dmg",
       "ipk": null,
       "zip": "https://github.com/Schrotty74/CodexVault/releases/download/v1.0.0/CodexVault-1.0.zip",
-      "sha256": null
+      "sha256": null,
+      "digests": {
+        "dmg": "cf7412d7091c15ad9d3f52aab6d6761e255cff8af4932ce918df73a480a47252",
+        "zip": "0cc5da9d148af5925ad7841f48d8bc8d2a66252d268362146080c2f1fc8d7e12"
+      }
     },
     "final": {
       "release": "v1.0.0",
@@ -112,7 +116,11 @@
         "dmg": "https://github.com/Schrotty74/CodexVault/releases/download/v1.0.0/CodexVault-1.0.dmg",
         "ipk": null,
         "zip": "https://github.com/Schrotty74/CodexVault/releases/download/v1.0.0/CodexVault-1.0.zip",
-        "sha256": null
+        "sha256": null,
+        "digests": {
+          "dmg": "cf7412d7091c15ad9d3f52aab6d6761e255cff8af4932ce918df73a480a47252",
+          "zip": "0cc5da9d148af5925ad7841f48d8bc8d2a66252d268362146080c2f1fc8d7e12"
+        }
       }
     },
     "beta": {
@@ -122,7 +130,11 @@
         "dmg": "https://github.com/Schrotty74/CodexVault/releases/download/v1.0.0-beta.4/CodexVault-1.0-Beta-4.dmg",
         "ipk": null,
         "zip": "https://github.com/Schrotty74/CodexVault/releases/download/v1.0.0-beta.4/CodexVault-1.0-Beta-4.zip",
-        "sha256": null
+        "sha256": null,
+        "digests": {
+          "dmg": "517efbc084a7a928194bb57b3e3943ae2f0b1a9c5fa34bdb2991514a2469f595",
+          "zip": "c03477c8e0dca45a268dc076855ea55f7314d36797cd263d4491c16bac5f1d18"
+        }
       }
     }
   },
@@ -146,7 +158,10 @@
       "dmg": null,
       "ipk": null,
       "zip": "https://github.com/Schrotty74/CalcBoy/releases/download/v3.1.0/CALC-BOY-Offline-3.1.0.zip",
-      "sha256": null
+      "sha256": null,
+      "digests": {
+        "zip": "09ea30d4ac6f81d8e74c5da8c1674b6ed520cd56a0dbbbcef829c42de3905898"
+      }
     },
     "final": {
       "release": "v3.1.0",
@@ -155,7 +170,10 @@
         "dmg": null,
         "ipk": null,
         "zip": "https://github.com/Schrotty74/CalcBoy/releases/download/v3.1.0/CALC-BOY-Offline-3.1.0.zip",
-        "sha256": null
+        "sha256": null,
+        "digests": {
+          "zip": "09ea30d4ac6f81d8e74c5da8c1674b6ed520cd56a0dbbbcef829c42de3905898"
+        }
       }
     },
     "beta": null
@@ -168,7 +186,10 @@
       "dmg": null,
       "ipk": null,
       "zip": "https://github.com/Schrotty74/Skybreak-Protocol/releases/download/v1.1.0/Skybreak-Protocol-1.1.0-offline.zip",
-      "sha256": null
+      "sha256": null,
+      "digests": {
+        "zip": "e3f3152acfcf0d55e008d70c32c943984449ca6b0af7d5973f9080b005ced537"
+      }
     },
     "final": {
       "release": "v1.1.0",
@@ -177,7 +198,10 @@
         "dmg": null,
         "ipk": null,
         "zip": "https://github.com/Schrotty74/Skybreak-Protocol/releases/download/v1.1.0/Skybreak-Protocol-1.1.0-offline.zip",
-        "sha256": null
+        "sha256": null,
+        "digests": {
+          "zip": "e3f3152acfcf0d55e008d70c32c943984449ca6b0af7d5973f9080b005ced537"
+        }
       }
     },
     "beta": {
@@ -187,7 +211,10 @@
         "dmg": null,
         "ipk": null,
         "zip": "https://github.com/Schrotty74/Skybreak-Protocol/releases/download/v1.0.1-beta.8/Skybreak-Protocol-1.0.1-beta.8-offline.zip",
-        "sha256": null
+        "sha256": null,
+        "digests": {
+          "zip": "ebb4936d6cbe1f08f25556770a01dbbb7a6d8bf6204af1de24e1f7b3e440c2f0"
+        }
       }
     }
   },
@@ -313,7 +340,8 @@
       "dmg": null,
       "ipk": null,
       "zip": "https://github.com/Schrotty74/Shortcuts/releases/download/v1.2.4/weather-for-city-1.2.4.zip",
-      "sha256": "https://github.com/Schrotty74/Shortcuts/releases/download/v1.2.4/weather-for-city-1.2.4.zip.sha256"
+      "sha256": null,
+      "sha256Zip": "https://github.com/Schrotty74/Shortcuts/releases/download/v1.2.4/weather-for-city-1.2.4.zip.sha256"
     },
     "final": {
       "release": "v1.2.4",
@@ -322,7 +350,8 @@
         "dmg": null,
         "ipk": null,
         "zip": "https://github.com/Schrotty74/Shortcuts/releases/download/v1.2.4/weather-for-city-1.2.4.zip",
-        "sha256": "https://github.com/Schrotty74/Shortcuts/releases/download/v1.2.4/weather-for-city-1.2.4.zip.sha256"
+        "sha256": null,
+        "sha256Zip": "https://github.com/Schrotty74/Shortcuts/releases/download/v1.2.4/weather-for-city-1.2.4.zip.sha256"
       }
     },
     "beta": null
@@ -423,7 +452,7 @@
           "dmg": null,
           "ipk": "https://github.com/Schrotty74/Enigma-Plugins/releases/download/boxsysteminfo-v0.1.11/enigma2-plugin-extensions-boxsysteminfo_0.1.11_armv7ahf-neon.ipk",
           "zip": null,
-          "sha256": "https://github.com/Schrotty74/Enigma-Plugins/releases/download/boxsysteminfo-v0.1.11/boxsysteminfo_0.1.11.sha256"
+          "sha256": null
         },
         "final": {
           "release": "boxsysteminfo-v0.1.11",
@@ -432,7 +461,7 @@
             "dmg": null,
             "ipk": "https://github.com/Schrotty74/Enigma-Plugins/releases/download/boxsysteminfo-v0.1.11/enigma2-plugin-extensions-boxsysteminfo_0.1.11_armv7ahf-neon.ipk",
             "zip": null,
-            "sha256": "https://github.com/Schrotty74/Enigma-Plugins/releases/download/boxsysteminfo-v0.1.11/boxsysteminfo_0.1.11.sha256"
+            "sha256": null
           }
         },
         "beta": null
@@ -447,7 +476,10 @@
       "dmg": null,
       "ipk": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-tv-launcher-v0.3.0/g5-tv-launcher_0.3.0_all.ipk",
       "zip": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-tv-launcher-v0.3.0/g5-tv-launcher-source_0.3.0.zip",
-      "sha256": null
+      "sha256": null,
+      "digests": {
+        "zip": "453d175fb758cc74b29a36ab86a5f9cb1d182cc15a7ac5e904fc253510d8a68a"
+      }
     },
     "final": {
       "release": "g5-tv-launcher-v0.3.0",
@@ -456,7 +488,10 @@
         "dmg": null,
         "ipk": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-tv-launcher-v0.3.0/g5-tv-launcher_0.3.0_all.ipk",
         "zip": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-tv-launcher-v0.3.0/g5-tv-launcher-source_0.3.0.zip",
-        "sha256": null
+        "sha256": null,
+        "digests": {
+          "zip": "453d175fb758cc74b29a36ab86a5f9cb1d182cc15a7ac5e904fc253510d8a68a"
+        }
       }
     },
     "beta": null
