@@ -183,7 +183,13 @@ jobs:
             if (assets.dmg) parts.push(`[${downloadLabel.dmg}](${assets.dmg})`);
             if (assets.zip) parts.push(`[${downloadLabel.zip}](${assets.zip})`);
             if (assets.ipk) parts.push(`[${downloadLabel.ipk}](${assets.ipk})`);
-            if (assets.sha256) parts.push(`[${downloadLabel.sha256}](${assets.sha256})`);
+            const hasSeparateChecksums = assets.sha256 && assets.sha256Zip && assets.sha256 !== assets.sha256Zip;
+            if (hasSeparateChecksums) {
+              parts.push(`[${language === "de" ? "DMG-Prüfsumme" : "DMG checksum"}](${assets.sha256})`);
+              parts.push(`[${language === "de" ? "ZIP-Prüfsumme" : "ZIP checksum"}](${assets.sha256Zip})`);
+            } else if (assets.sha256) {
+              parts.push(`[${downloadLabel.sha256}](${assets.sha256})`);
+            }
 
             return `**Status:** ${parts.join(" · ")}`;
           }
