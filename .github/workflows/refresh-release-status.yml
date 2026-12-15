@@ -178,18 +178,11 @@ jobs:
             const preferredRelease = data.stage === "Beta" ? data.beta : data.final;
             const assets = preferredRelease?.assets || data.assets || {};
             const downloadLabel = language === "de"
-              ? { dmg: "DMG herunterladen", zip: "ZIP herunterladen", sha256: "Prüfsummen", ipk: "IPK herunterladen" }
-              : { dmg: "Download DMG", zip: "Download ZIP", sha256: "Checksums", ipk: "Download IPK" };
+              ? { dmg: "DMG herunterladen", zip: "ZIP herunterladen", ipk: "IPK herunterladen" }
+              : { dmg: "Download DMG", zip: "Download ZIP", ipk: "Download IPK" };
             if (assets.dmg) parts.push(`[${downloadLabel.dmg}](${assets.dmg})`);
             if (assets.zip) parts.push(`[${downloadLabel.zip}](${assets.zip})`);
             if (assets.ipk) parts.push(`[${downloadLabel.ipk}](${assets.ipk})`);
-            const hasSeparateChecksums = assets.sha256 && assets.sha256Zip && assets.sha256 !== assets.sha256Zip;
-            if (hasSeparateChecksums) {
-              parts.push(`[${language === "de" ? "DMG-Prüfsumme" : "DMG checksum"}](${assets.sha256})`);
-              parts.push(`[${language === "de" ? "ZIP-Prüfsumme" : "ZIP checksum"}](${assets.sha256Zip})`);
-            } else if (assets.sha256) {
-              parts.push(`[${downloadLabel.sha256}](${assets.sha256})`);
-            }
 
             return `**Status:** ${parts.join(" · ")}`;
           }
