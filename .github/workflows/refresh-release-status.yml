@@ -73,8 +73,8 @@ jobs:
               };
               const dmgChecksum = checksumFor(dmg);
               const zipChecksum = checksumFor(zip);
-              const manifest = dmgChecksum && zipChecksum ? null
-                : assetFor(name => /^(?:sha[-_]?256sums|checksums)(?:[-_.].*)?$/.test(name));
+              const manifest = assetFor(name => name === "sha256sums.txt")
+                || assetFor(name => /^(?:sha[-_]?256sums|checksums)(?:[-_.].*)?$/.test(name));
               const digests = {};
               if (dmg && !manifest && !dmgChecksum && digestFor(dmg)) digests.dmg = digestFor(dmg);
               if (zip && !manifest && !zipChecksum && digestFor(zip)) digests.zip = digestFor(zip);
