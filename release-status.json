@@ -348,23 +348,23 @@
   },
   "NZBPort-Downloader": {
     "stage": "Beta",
-    "release": "v0.1.0-beta.4",
-    "updatedAt": "2026-12-12T05:18:36Z",
+    "release": "v0.1.0-beta.5",
+    "updatedAt": "2026-12-16T06:03:50Z",
     "assets": {
-      "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.dmg",
+      "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.5/NZBPort-Downloader-0.1.0-beta.5-arm64.dmg",
       "ipk": null,
-      "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.zip",
-      "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/SHA256SUMS.txt"
+      "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.5/NZBPort-Downloader-0.1.0-beta.5-arm64.zip",
+      "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.5/SHA256SUMS.txt"
     },
     "final": null,
     "beta": {
-      "release": "v0.1.0-beta.4",
-      "updatedAt": "2026-12-12T05:18:36Z",
+      "release": "v0.1.0-beta.5",
+      "updatedAt": "2026-12-16T06:03:50Z",
       "assets": {
-        "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.dmg",
+        "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.5/NZBPort-Downloader-0.1.0-beta.5-arm64.dmg",
         "ipk": null,
-        "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.zip",
-        "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/SHA256SUMS.txt"
+        "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.5/NZBPort-Downloader-0.1.0-beta.5-arm64.zip",
+        "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.5/SHA256SUMS.txt"
       }
     }
   },
