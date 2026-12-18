@@ -390,6 +390,28 @@
     },
     "beta": null
   },
+  "TaktAtlas": {
+    "stage": "Beta",
+    "release": "v0.1.0-beta.1",
+    "updatedAt": "2026-12-17T07:03:22Z",
+    "assets": {
+      "dmg": "https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/TaktAtlas-0.1.0-beta.1-macOS-arm64.dmg",
+      "ipk": null,
+      "zip": "https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/TaktAtlas-0.1.0-beta.1-macOS-arm64.zip",
+      "sha256": "https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/SHA256SUMS.txt"
+    },
+    "final": null,
+    "beta": {
+      "release": "v0.1.0-beta.1",
+      "updatedAt": "2026-12-17T07:03:22Z",
+      "assets": {
+        "dmg": "https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/TaktAtlas-0.1.0-beta.1-macOS-arm64.dmg",
+        "ipk": null,
+        "zip": "https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/TaktAtlas-0.1.0-beta.1-macOS-arm64.zip",
+        "sha256": "https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/SHA256SUMS.txt"
+      }
+    }
+  },
   "Enigma-Plugins": {
     "stage": "Collection",
     "release": null,
