@@ -370,22 +370,22 @@
   },
   "TunerAtlas": {
     "stage": "Final",
-    "release": "v1.99.27",
-    "updatedAt": "2026-12-17T04:46:17Z",
+    "release": "v1.99.28",
+    "updatedAt": "2026-12-19T11:11:05Z",
     "assets": {
-      "dmg": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.27/TunerAtlas_1.99.27_arm64.dmg",
-      "ipk": null,
+      "dmg": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.28/TunerAtlas_1.99.28_arm64.dmg",
+      "ipk": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.28/Homebrew-Channel_0.8.0_Catalog-Browser-Mod-1.2.1_all.ipk",
       "zip": null,
-      "sha256": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.27/SHA256SUMS.txt"
+      "sha256": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.28/SHA256SUMS.txt"
     },
     "final": {
-      "release": "v1.99.27",
-      "updatedAt": "2026-12-17T04:46:17Z",
+      "release": "v1.99.28",
+      "updatedAt": "2026-12-19T11:11:05Z",
       "assets": {
-        "dmg": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.27/TunerAtlas_1.99.27_arm64.dmg",
-        "ipk": null,
+        "dmg": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.28/TunerAtlas_1.99.28_arm64.dmg",
+        "ipk": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.28/Homebrew-Channel_0.8.0_Catalog-Browser-Mod-1.2.1_all.ipk",
         "zip": null,
-        "sha256": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.27/SHA256SUMS.txt"
+        "sha256": "https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.28/SHA256SUMS.txt"
       }
     },
     "beta": null
