@@ -482,27 +482,27 @@
   },
   "LG-G5-Apps": {
     "stage": "Final",
-    "release": "g5-tv-launcher-v0.3.0",
-    "updatedAt": "2026-11-04T06:06:42Z",
+    "release": "g5-system-monitor-v0.9.4",
+    "updatedAt": "2026-12-22T14:26:50Z",
     "assets": {
       "dmg": null,
-      "ipk": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-tv-launcher-v0.3.0/g5-tv-launcher_0.3.0_all.ipk",
-      "zip": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-tv-launcher-v0.3.0/g5-tv-launcher-source_0.3.0.zip",
+      "ipk": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-system-monitor-v0.9.4/g5-system-monitor_0.9.4_all.ipk",
+      "zip": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-system-monitor-v0.9.4/g5-system-monitor-source-v0.9.4.zip",
       "sha256": null,
       "digests": {
-        "zip": "453d175fb758cc74b29a36ab86a5f9cb1d182cc15a7ac5e904fc253510d8a68a"
+        "zip": "5f6bd2ee37b5b58fa756ae7a049d69e0d95a83d3fb5f8fde1456a4fc1167ee85"
       }
     },
     "final": {
-      "release": "g5-tv-launcher-v0.3.0",
-      "updatedAt": "2026-11-04T06:06:42Z",
+      "release": "g5-system-monitor-v0.9.4",
+      "updatedAt": "2026-12-22T14:26:50Z",
       "assets": {
         "dmg": null,
-        "ipk": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-tv-launcher-v0.3.0/g5-tv-launcher_0.3.0_all.ipk",
-        "zip": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-tv-launcher-v0.3.0/g5-tv-launcher-source_0.3.0.zip",
+        "ipk": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-system-monitor-v0.9.4/g5-system-monitor_0.9.4_all.ipk",
+        "zip": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-system-monitor-v0.9.4/g5-system-monitor-source-v0.9.4.zip",
         "sha256": null,
         "digests": {
-          "zip": "453d175fb758cc74b29a36ab86a5f9cb1d182cc15a7ac5e904fc253510d8a68a"
+          "zip": "5f6bd2ee37b5b58fa756ae7a049d69e0d95a83d3fb5f8fde1456a4fc1167ee85"
         }
       }
     },
