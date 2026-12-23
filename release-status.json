@@ -348,23 +348,23 @@
   },
   "NZBPort-Downloader": {
     "stage": "Beta",
-    "release": "v0.1.0-rc.2",
-    "updatedAt": "2026-12-21T07:29:11Z",
+    "release": "v0.1.0-rc.3",
+    "updatedAt": "2026-12-23T05:35:33Z",
     "assets": {
-      "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.2/NZBPort-Downloader-0.1.0-rc.2-arm64.dmg",
+      "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.3/NZBPort-Downloader-0.1.0-rc.3-arm64.dmg",
       "ipk": null,
-      "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.2/NZBPort-Downloader-0.1.0-rc.2-arm64.zip",
-      "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.2/SHA256SUMS.txt"
+      "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.3/NZBPort-Downloader-0.1.0-rc.3-arm64.zip",
+      "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.3/SHA256SUMS.txt"
     },
     "final": null,
     "beta": {
-      "release": "v0.1.0-rc.2",
-      "updatedAt": "2026-12-21T07:29:11Z",
+      "release": "v0.1.0-rc.3",
+      "updatedAt": "2026-12-23T05:35:33Z",
       "assets": {
-        "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.2/NZBPort-Downloader-0.1.0-rc.2-arm64.dmg",
+        "dmg": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.3/NZBPort-Downloader-0.1.0-rc.3-arm64.dmg",
         "ipk": null,
-        "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.2/NZBPort-Downloader-0.1.0-rc.2-arm64.zip",
-        "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.2/SHA256SUMS.txt"
+        "zip": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.3/NZBPort-Downloader-0.1.0-rc.3-arm64.zip",
+        "sha256": "https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.3/SHA256SUMS.txt"
       }
     }
   },
@@ -414,13 +414,13 @@
   },
   "agent-restore": {
     "stage": "Beta",
-    "release": "v1.3-beta.3",
-    "updatedAt": "2026-12-21T08:45:05Z",
+    "release": "v1.3-beta.4",
+    "updatedAt": "2026-12-23T05:42:01Z",
     "assets": {
-      "dmg": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.3/Agent-Restore-1.3-beta.3-macOS-arm64.dmg",
+      "dmg": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.4/Agent-Restore-1.3-beta.4-macOS-arm64.dmg",
       "ipk": null,
-      "zip": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.3/Agent-Restore-1.3-beta.3-macOS-arm64.zip",
-      "sha256": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.3/SHA256SUMS.txt"
+      "zip": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.4/Agent-Restore-1.3-beta.4-macOS-arm64.zip",
+      "sha256": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.4/SHA256SUMS.txt"
     },
     "final": {
       "release": "v1.2",
@@ -433,13 +433,13 @@
       }
     },
     "beta": {
-      "release": "v1.3-beta.3",
-      "updatedAt": "2026-12-21T08:45:05Z",
+      "release": "v1.3-beta.4",
+      "updatedAt": "2026-12-23T05:42:01Z",
       "assets": {
-        "dmg": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.3/Agent-Restore-1.3-beta.3-macOS-arm64.dmg",
+        "dmg": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.4/Agent-Restore-1.3-beta.4-macOS-arm64.dmg",
         "ipk": null,
-        "zip": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.3/Agent-Restore-1.3-beta.3-macOS-arm64.zip",
-        "sha256": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.3/SHA256SUMS.txt"
+        "zip": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.4/Agent-Restore-1.3-beta.4-macOS-arm64.zip",
+        "sha256": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.4/SHA256SUMS.txt"
       }
     }
   },
