@@ -68,6 +68,17 @@
       "video": "/Portfolio/assets/pets/nyx-preview.mp4"
     },
     {
+      "name": "Sarah",
+      "slug": "sarah",
+      "folder": "Sarah",
+      "url": "https://github.com/Schrotty74/chatgpt-pets/tree/main/Sarah",
+      "version": null,
+      "releaseUrl": null,
+      "download": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Sarah/sarah-spritesheet.webp",
+      "preview": "https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Sarah/preview-hd.webp",
+      "video": "/Portfolio/assets/pets/sarah-preview.mp4"
+    },
+    {
       "name": "Spindle",
       "slug": "spindle",
       "folder": "Spindle",
