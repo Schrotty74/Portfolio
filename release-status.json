@@ -414,13 +414,13 @@
   },
   "agent-restore": {
     "stage": "Beta",
-    "release": "v1.3-beta.5",
-    "updatedAt": "2026-12-24T10:10:54Z",
+    "release": "v1.3-beta.7",
+    "updatedAt": "2026-12-25T06:07:42Z",
     "assets": {
-      "dmg": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.5/Agent-Restore-1.3-beta.5-macOS-arm64.dmg",
+      "dmg": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.7/Agent-Restore-1.3-beta.7-macOS-arm64.dmg",
       "ipk": null,
-      "zip": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.5/Agent-Restore-1.3-beta.5-macOS-arm64.zip",
-      "sha256": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.5/SHA256SUMS.txt"
+      "zip": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.7/Agent-Restore-1.3-beta.7-macOS-arm64.zip",
+      "sha256": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.7/SHA256SUMS.txt"
     },
     "final": {
       "release": "v1.2",
@@ -433,13 +433,13 @@
       }
     },
     "beta": {
-      "release": "v1.3-beta.5",
-      "updatedAt": "2026-12-24T10:10:54Z",
+      "release": "v1.3-beta.7",
+      "updatedAt": "2026-12-25T06:07:42Z",
       "assets": {
-        "dmg": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.5/Agent-Restore-1.3-beta.5-macOS-arm64.dmg",
+        "dmg": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.7/Agent-Restore-1.3-beta.7-macOS-arm64.dmg",
         "ipk": null,
-        "zip": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.5/Agent-Restore-1.3-beta.5-macOS-arm64.zip",
-        "sha256": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.5/SHA256SUMS.txt"
+        "zip": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.7/Agent-Restore-1.3-beta.7-macOS-arm64.zip",
+        "sha256": "https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.7/SHA256SUMS.txt"
       }
     }
   },
