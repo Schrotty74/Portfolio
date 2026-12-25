@@ -2,6 +2,7 @@
 // Read-only checks for the current static portfolio and release mappings.
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
+import { join } from 'node:path';
 const read = p => readFileSync(p, 'utf8');
 const failures = [];
 const check = (condition, message) => { if (!condition) failures.push(message); };
@@ -20,6 +21,33 @@ const object = (source, pattern, label) => {
   try { return runInNewContext(`(${match[1]})`, Object.create(null), { timeout: 1000 }); }
   catch { failures.push(`Invalid mapping: ${label}`); return {}; }
 };
+// Check all public HTML, not only the listed product pages. This is a syntax check;
+// the weekly watch separately verifies remote image targets and semantic metadata.
+function* htmlFiles(directory) {
+  for (const entry of readdirSync(directory, { withFileTypes: true })) {
+    if (entry.name.startsWith('.')) continue;
+    const path = join(directory, entry.name);
+    if (entry.isDirectory()) yield* htmlFiles(path);
+    else if (entry.isFile() && path.endsWith('.html')) yield path;
+  }
+}
+for (const file of htmlFiles('.')) {
+  const html = read(file);
+  for (const [tag] of html.matchAll(/<meta\b[^>]*>/gi)) {
+    if (!/\b(?:property|name)="(?:og:image|twitter:image)"/i.test(tag)) continue;
+    const value = tag.match(/\bcontent="([^"]*)"/i)?.[1];
+    let valid = false;
+    try {
+      const url = new URL(value);
+      valid = url.protocol === 'https:' && (value.match(/https?:\/\//gi) || []).length === 1;
+    } catch { /* reported below */ }
+    check(valid, `Invalid preview image URL: ${file}: ${value || '(missing)'}`);
+  }
+  if (file.startsWith('de/')) {
+    check(!/<div class="status-pill">Development<\/div>/.test(html), `Untranslated status badge: ${file}`);
+  }
+}
+const sitemapUrls = new Set(Array.from(read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g), m => m[1]));
 const homes = { en: read('index.html'), de: read('de/index.html') };
 const mappings = Object.fromEntries(Object.entries(homes).map(([lang, html]) => [lang, object(html, /repoBySlug=(\{[^}]*\})/, `${lang} home`)]));
 const staticNames = object(read('assets/static-app.js'), /const names=(\{[^}]*\})/, 'static-app');
@@ -66,6 +94,10 @@ for (const [lang, html] of Object.entries(homes)) {
       check(syncNames[repo] === slug, `Missing or inconsistent release sync mapping: ${slug}`);
     }
     const file = `${lang === 'de' ? 'de/' : ''}apps/${slug}/index.html`;
+    const sitemapPage = `https://schrotty74.github.io${prefix}${slug}/`;
+    check(sitemapUrls.has(sitemapPage), `Missing project or collection in sitemap: ${sitemapPage}`);
+    const technicalFile = file.replace(/index\.html$/, 'technical/index.html');
+    if (existsSync(technicalFile)) check(sitemapUrls.has(sitemapPage + 'technical/'), `Missing technical page in sitemap: ${sitemapPage}technical/`);
     if (!existsSync(file)) { failures.push(`Missing ${lang} page: ${slug}`); continue; }
     const page = read(file);
     checkAiNotice(page, lang, file);

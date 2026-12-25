@@ -11,7 +11,7 @@ for(const [repo,slug] of Object.entries(slugs)){
     const file=locale+"apps/"+slug+"/index.html";if(!fs.existsSync(file))continue;
     let html=fs.readFileSync(file,"utf8"),next=html,de=!!locale;
     // Preserve the static link to all releases and avoid reintroducing direct links.
-    next=next.replace(/(<div class="status-pill">)[\s\S]*?(<\/div>)/,(m,a,b)=>a+escape(data.stage+(data.release?" "+data.release:""))+b);
+    next=next.replace(/(<div class="status-pill">)[\s\S]*?(<\/div>)/,(m,a,b)=>a+escape((de&&data.stage==="Development"?"Entwicklung":data.stage)+(data.release?" "+data.release:""))+b);
     if(next!==html){fs.writeFileSync(file,next);count++;}
   }
 }

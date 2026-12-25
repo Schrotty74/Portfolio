@@ -40,11 +40,11 @@ jobs:
             return response.json();
           }
 
-          async function latestStatus(repository) {
-            const releases = await githubJson(`/repos/Schrotty74/${repository}/releases?per_page=100`);
+          async function latestStatus(repository, tagPrefix = null, releaseData = null) {
+            const releases = releaseData ?? await githubJson(`/repos/Schrotty74/${repository}/releases?per_page=100`);
             // Sort explicitly by publication date; GitHub API response order is not a release-date guarantee.
             const published = releases
-              .filter(candidate => !candidate.draft)
+              .filter(candidate => !candidate.draft && (!tagPrefix || candidate.tag_name.toLowerCase().startsWith(tagPrefix)))
               .sort((a, b) => {
                 const aTime = Date.parse(a.published_at || a.created_at || 0) || 0;
                 const bTime = Date.parse(b.published_at || b.created_at || 0) || 0;
@@ -118,8 +118,24 @@ jobs:
             };
           }
 
+          async function lgCollectionStatus() {
+            const repository = "LG-G5-Apps";
+            const releases = await githubJson(`/repos/Schrotty74/${repository}/releases?per_page=100`);
+            const items = Object.fromEntries(await Promise.all([
+              ["G5SystemMonitor", "g5-system-monitor-"],
+              ["G5TVLauncher", "g5-tv-launcher-"]
+            ].map(async ([name, prefix]) => [name, await latestStatus(repository, prefix, releases)])));
+            const updatedAt = Object.values(items).map(item => item.updatedAt).filter(Boolean).sort().at(-1) || null;
+            return {
+              stage: "Collection", release: null, updatedAt,
+              assets: { dmg: null, ipk: null, zip: null, sha256: null },
+              final: null, beta: null, items
+            };
+          }
+
           (async () => {
-            const entries = await Promise.all(repositories.map(async repository => [repository, await latestStatus(repository)]));
+            const entries = await Promise.all(repositories.map(async repository => [repository,
+              repository === "LG-G5-Apps" ? await lgCollectionStatus() : await latestStatus(repository)]));
             const status = Object.fromEntries(entries);
             // A collection is not a final release of one of its contained apps.
             if (status["Enigma-Plugins"]) {
