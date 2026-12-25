@@ -208,7 +208,10 @@ jobs:
 
             for (const [repository, data] of Object.entries(status)) {
               const repositoryUrl = `https://github.com/${owner}/${repository}`;
-              const position = content.indexOf(repositoryUrl, featuredStart);
+              // Match the complete repository link, not a prefix of another project's name.
+              const exactLinks = [repositoryUrl + ")", repositoryUrl + "/)"];
+              const position = exactLinks.map(link => content.indexOf(link, featuredStart))
+                .filter(index => index >= 0).sort((a, b) => a - b)[0] ?? -1;
               if (position < 0) continue;
 
               const sectionStart = content.lastIndexOf("\n### ", position);
@@ -228,7 +231,7 @@ jobs:
                 section = section.replace(markerPattern, block);
               } else {
                 const lines = section.split("\n");
-                const linkIndex = lines.findIndex(line => line.includes(repositoryUrl));
+                const linkIndex = lines.findIndex(line => exactLinks.some(link => line.includes(link)));
                 if (linkIndex >= 0) lines.splice(linkIndex, 0, block);
                 section = lines.join("\n");
               }

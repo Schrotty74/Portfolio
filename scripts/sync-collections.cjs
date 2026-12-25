@@ -21,9 +21,9 @@ function template(cfg,item,de,readme,altReadme){
  const allPoints=bullets(readme,30).length?bullets(readme,30):bullets(altReadme,30);
  const points=cfg.repo==="LG-G5-Apps"&&item.slug==="g5-tv-launcher"?[0,1,3,4,5,6,7,11,17,18].map(i=>allPoints[i]).filter(Boolean):allPoints.slice(0,14);
  const url="https://github.com/Schrotty74/"+cfg.repo+"/tree/main/"+item.folder;
- const downloadLabel=cfg.kind==="pets"?(de?"Sprite-Sheet herunterladen":"Download sprite sheet"):"Download IPK";
+ const downloadLabel=cfg.kind==="pets"?(de?"Sprite-Sheet herunterladen":"Download sprite sheet"):(de?"IPK":"Download IPK");
  const displayVersion=String(item.version??"").match(/(?:^|-)v?(\d+\.\d+(?:\.\d+)*(?:[-+][A-Za-z0-9.-]+)?)$/i)?.[1];
- const file=item.download?'<a href="'+safe(item.download)+'" target="_blank" rel="noreferrer">'+downloadLabel+(displayVersion?" v"+safe(displayVersion):"")+' <span>↗</span></a>':"";
+ const file=item.download?'<a href="'+safe(item.download)+'" target="_blank" rel="noreferrer">'+downloadLabel+(displayVersion?" v"+safe(displayVersion):"")+(de&&cfg.kind!=="pets"?" herunterladen":"")+' <span>↗</span></a>':"";
  const highResPet=cfg.kind==="pets"&&item.preview?.endsWith("/preview-hd.webp");
  const video=cfg.kind==="pets"&&item.video?'<a href="'+safe(item.video)+'" target="_blank" rel="noreferrer">'+(de?"Vorschauvideo ansehen":"Watch the preview video")+' <span>↗</span></a>':"";
  const photo=item.preview?'<img src="'+safe(item.preview)+'" alt="'+safe(item.name)+'" loading="eager"'+(highResPet?' style="object-fit:contain;box-sizing:border-box;padding:clamp(16px,5%,36px)"':"")+'/>':"";
@@ -60,7 +60,7 @@ function put(filename,content){fs.mkdirSync(path.dirname(filename),{recursive:tr
   const items=[];
   for(const dir of dirs){
    const raw=dir.path.split("/").pop(),id=slug(raw),name=nice(raw);
-   const prefix=raw.toLowerCase().replace(/[^a-z0-9]/g,"");
+   const prefix=(cfg.repo==="LG-G5-Apps"&&raw==="system-monitor"?"g5-system-monitor":raw).toLowerCase().replace(/[^a-z0-9]/g,"");
    const matching=(releases||[]).filter(r=>!r.draft&&r.tag_name.toLowerCase().replace(/[^a-z0-9]/g,"").startsWith(prefix)).sort((a,b)=>Date.parse(b.published_at||b.created_at)-Date.parse(a.published_at||a.created_at));
    const rel=matching[0];
    // LG releases may bundle several apps. Only use this app's installable IPK.

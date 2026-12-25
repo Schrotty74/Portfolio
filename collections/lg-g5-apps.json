@@ -6,9 +6,9 @@
       "slug": "system-monitor",
       "folder": "apps/system-monitor",
       "url": "https://github.com/Schrotty74/LG-G5-Apps/tree/main/apps/system-monitor",
-      "version": "0.9.4",
-      "releaseUrl": null,
-      "download": "https://raw.githubusercontent.com/Schrotty74/LG-G5-Apps/main/apps/system-monitor/g5-system-monitor_0.9.4_all.ipk",
+      "version": "g5-system-monitor-v0.9.4",
+      "releaseUrl": "https://github.com/Schrotty74/LG-G5-Apps/releases/tag/g5-system-monitor-v0.9.4",
+      "download": "https://github.com/Schrotty74/LG-G5-Apps/releases/download/g5-system-monitor-v0.9.4/g5-system-monitor_0.9.4_all.ipk",
       "preview": "https://raw.githubusercontent.com/Schrotty74/LG-G5-Apps/main/apps/system-monitor/preview.png"
     },
     {
