@@ -42,5 +42,6 @@
 <script>
 document.querySelectorAll('[data-theme-choice]').forEach(button=>button.addEventListener('click',()=>{const theme=button.dataset.themeChoice;document.documentElement.dataset.theme=theme;document.querySelectorAll('[data-theme-choice]').forEach(b=>b.classList.toggle('active',b===button));}));
 </script>
+<script type="module">import{motionPaused}from"/Portfolio/assets/site-accessibility.js?v=48";if(motionPaused()){const b=document.querySelector("[data-motion-toggle]");b.textContent="Resume animations";b.setAttribute("aria-pressed","true")}</script>
 </body>
 </html>

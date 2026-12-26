@@ -16,6 +16,8 @@ function syncMotionButtons() {
   }
 }
 if (typeof document !== "undefined") {
+  // static-app.js checks this so that one click does not toggle twice.
+  window.portfolioMotionHandled = true;
   document.addEventListener("click", event => {
     if (!event.target.closest?.("[data-motion-toggle]")) return;
     document.documentElement.dataset.motionPaused = String(!motionPaused());

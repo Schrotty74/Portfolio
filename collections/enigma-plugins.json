@@ -9,7 +9,8 @@
       "version": "boxsysteminfo-v0.1.11",
       "releaseUrl": "https://github.com/Schrotty74/Enigma-Plugins/releases/tag/boxsysteminfo-v0.1.11",
       "download": "https://github.com/Schrotty74/Enigma-Plugins/releases/download/boxsysteminfo-v0.1.11/enigma2-plugin-extensions-boxsysteminfo_0.1.11_armv7ahf-neon.ipk",
-      "preview": "https://raw.githubusercontent.com/Schrotty74/Enigma-Plugins/main/plugins/BoxSystemInfo/src/usr/lib/enigma2/python/Plugins/Extensions/BoxSystemInfo/icon.png"
+      "preview": "https://raw.githubusercontent.com/Schrotty74/Enigma-Plugins/main/plugins/BoxSystemInfo/src/usr/lib/enigma2/python/Plugins/Extensions/BoxSystemInfo/icon.png",
+      "checksum": "https://github.com/Schrotty74/Enigma-Plugins/releases/download/boxsysteminfo-v0.1.11/boxsysteminfo_0.1.11.sha256"
     }
   ]
 }

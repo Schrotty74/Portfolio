@@ -207,7 +207,7 @@ jobs:
               : { dmg: "Download DMG", zip: "Download ZIP", ipk: "Download IPK" };
             if (assets.dmg) parts.push(`[${downloadLabel.dmg}](${assets.dmg})`);
             if (assets.zip) parts.push(`[${downloadLabel.zip}](${assets.zip})`);
-            if (assets.ipk) parts.push(`[${downloadLabel.ipk}](${assets.ipk})`);
+            if (assets.ipk) parts.push(`[${repository === "TunerAtlas" ? "Homebrew Catalog Browser Mod (TV-IPK)" : downloadLabel.ipk}](${assets.ipk})`);
 
             return `**Status:** ${parts.join(" · ")}`;
           }
